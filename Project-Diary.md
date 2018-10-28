@@ -8,20 +8,25 @@ The following documentations are written retrospective as part of College demand
 # Meeting
 
 Date:29.7.18
+
 We sent an email to Dan nirel describing the game in general and how each team can win so Mr Dan pointed us to some new things in the name such as each team collects points by doing tasks in the game and the team which collect more points he has more advantage to win, and the racing car and the weapon which the shooters uses can level up like less recoil... and more acceleration for the car for example.
 after that Mr Dan asked us to make סקר שוק and we pointed a meeting by using Skype.
 
 Date 26.8.18
+
 סקר שוק was created,Me and my partner met to form the review and sent it to Mr Dan to view it there was a misunderstanding and we repeated the review one more again adding new games and how can we make this game by using GTA5 mod.
 
 Date 30.8.2018
+
 It was the first time meeting with Mr Dan nirel by using Skype. and we discussed the game and the market exploration. and he asked us to create Requirements Document, and pointed a new meeting after a week.
 and we completed טופס התנעה in jce moodle so Mr Dan can sign it.
 
 Date 5.9.2018
+
 Me and My Partner Omar Burqan create the Requirements Document and sent it to Mr Dan by email.
 
 Date 6.9.2018
+
 it was a meeting with Mr Dan by Skype we discussed the Requirements Document and Mr Dan pointed us to some new things we can take advantage from it such as Unity asset store and a tutorial in youtube to make a game like GTA.
 and he asked us to do some tasks in unity engine such as the multiplayer thing and the character which will be used and the package of racing cars which we will use in the game.
 
