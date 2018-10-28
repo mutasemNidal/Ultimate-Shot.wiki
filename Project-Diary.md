@@ -33,9 +33,34 @@ and he asked us to do some tasks in unity engine such as the multiplayer thing a
 ### Date 20.9.2018
 
 we met with Mr Dan discussed the problems we met in the multiplayer and we showed him the character and its movement and animations.
-Mr Dan asked to some new tasks to do untill the next meeting which was pointed to 16.10.18 and then it was delayed to 6.11.18.
+Mr Dan asked to some new tasks such a repository in git-hub and a project Diary to do until the next meeting which was pointed to 16.10.18 and then it was delayed to 6.11.18.
 
-### still working untill next meeting.
+### Date 25.9.2018
+
+we started working with the code by using unity engine first of all we started with the character properties and multiplayer,such as game manager and input controller,and its events.
+
+### Date 27.9.2018 
+
+we continued working on the player movement and its camera movement.
+
+### Date 28.9.2018
+
+we created the main character in the game which its the shooter(person) and its hitpoints, crosshair and destructables
+
+### Date 1.10.2018 
+
+we continued on the code in unity engine scripting and we made the timer ,respawner and weapon reloader.
+
+### Date 2.10.2018
+
+we used Mixamo and downloaded a character and its animation and we implemented it in unity engine.
+
+### Date 4.10.2018
+
+we attached a real weapon on the character and started creating the bullets which will come out from the weapon when the player shots.
+
+### still working until next meeting.
+
  
  
 
