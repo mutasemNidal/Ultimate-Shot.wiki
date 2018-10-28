@@ -30,7 +30,12 @@ Me and My Partner Omar Burqan create the Requirements Document and sent it to Mr
 it was a meeting with Mr Dan by Skype we discussed the Requirements Document and Mr Dan pointed us to some new things we can take advantage from it such as Unity asset store and a tutorial in youtube to make a game like GTA.
 and he asked us to do some tasks in unity engine such as the multiplayer thing and the character which will be used and the package of racing cars which we will use in the game.
 
+### Date 20.9.2018
 
+we met with Mr Dan discussed the problems we met in the multiplayer and we showed him the character and its movement and animations.
+Mr Dan asked to some new tasks to do untill the next meeting which was pointed to 16.10.18 and then it was delayed to 6.11.18.
+
+### still working untill next meeting.
  
  
 
