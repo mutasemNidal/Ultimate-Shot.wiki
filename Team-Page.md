@@ -1,7 +1,4 @@
-# Omar Burqan 
 [Omar Burqan profile](https://github.com/omarburqan)
-
-# Mutasem Nidal 
 [Mustasem Nidal profile](https://github.com/mutasemNidal)
 
 ## Education & Location 
