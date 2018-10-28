@@ -10,7 +10,7 @@ The following documentations are written retrospective as part of College demand
 ### Date:29.7.18
 
 We sent an email to Dan nirel describing the game in general and how each team can win so Mr Dan pointed us to some new things in the name such as each team collects points by doing tasks in the game and the team which collect more points he has more advantage to win, and the racing car and the weapon which the shooters uses can level up like less recoil... and more acceleration for the car for example.
-after that Mr Dan asked us to make סקר שוק and we pointed a meeting by using Skype.
+after that Mr Dan asked us to make market exploration and we pointed a meeting by using Skype.
 
 ### Date 26.8.18
 
