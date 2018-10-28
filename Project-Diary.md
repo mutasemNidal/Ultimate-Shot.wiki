@@ -14,7 +14,7 @@ after that Mr Dan asked us to make סקר שוק and we pointed a meeting by usi
 
 ### Date 26.8.18
 
-סקר שוק was created,Me and my partner met to form the review and sent it to Mr Dan to view it there was a misunderstanding and we repeated the review one more again adding new games and how can we make this game by using GTA5 mod.
+Market exploration was created,Me and my partner met to form the review and sent it to Mr Dan to view it there was a misunderstanding and we repeated the review one more again adding new games and how can we make this game by using GTA5 mod.
 
 ### Date 30.8.2018
 
