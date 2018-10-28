@@ -1,6 +1,8 @@
-[Omar Burqan profile](https://github.com/omarburqan)
+[Omar Burqan profile](https://github.com/omarburqan).
+
+[Mustasem Nidal profile](https://github.com/mutasemNidal).
+
 ***
-[Mustasem Nidal profile](https://github.com/mutasemNidal)
 
 ## Education & Location 
 we lived and raised in east jerusalem, we are studying in jerusalem college of engineering.
