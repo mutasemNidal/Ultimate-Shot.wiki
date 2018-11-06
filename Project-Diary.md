@@ -74,6 +74,10 @@ we implemented the network lobby manager and we still working to edit as we want
 
 we chose a package to implement from the unity asset store for the cars which will be used in the game which we will work on it after we finish the edition of the network lobby manager so each player can choose which team he want to play with and the type of player (shooter,drive)
 
+### Date 1.11.2018
+
+Still learning unity custom HUD so we can finish the lobby manager .
+
 ### Date 6.11.2018
 we edited טופס הצעה because Mr Dan showed us some mistakes . 
 
