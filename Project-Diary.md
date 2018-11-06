@@ -23,11 +23,11 @@ and we completed טופס התנעה in jce moodle so Mr Dan can sign it.
 
 ### Date 5.9.2018
 
-Me and My Partner Omar Burqan create the Requirements Document and sent it to Mr Dan by email.
+Me and My Partner create the Requirements Document and sent it to Mr Dan by email.
 
 ### Date 6.9.2018
 
-it was a meeting with Mr Dan by Skype we discussed the Requirements Document and Mr Dan pointed us to some new things we can take advantage from it such as Unity asset store and a tutorial in youtube to make a game like GTA.
+it was a meeting with Mr Dan by Skype we discussed the Requirements Document and Mr Dan pointed us to some new things we can take advantage from it such as Unity asset store and a tutorial in YouTube to make a game like GTA.
 and he asked us to do some tasks in unity engine such as the multiplayer thing and the character which will be used and the package of racing cars which we will use in the game.
 
 ### Date 20.9.2018
@@ -45,11 +45,11 @@ we continued working on the player movement and its camera movement.
 
 ### Date 28.9.2018
 
-we created the main character in the game which its the shooter(person) and its hitpoints, crosshair and destructables
+we though about the main character in the game which its the shooter(person) .
 
 ### Date 1.10.2018 
 
-we continued on the code in unity engine scripting and we made the timer ,respawner and weapon reloader.
+we finished the multiplayer and checked that it is not laggy when syncing whether it is LAN OR WAN
 
 ### Date 2.10.2018
 
@@ -57,8 +57,27 @@ we used Mixamo and downloaded a character and its animation and we implemented i
 
 ### Date 4.10.2018
 
-we attached a real weapon on the character and started creating the bullets which will come out from the weapon when the player shots.
+we worked on the player movement and it's basic behavior 
 
+### Date 6.10.2018 
+
+we implemented a script on the character so the character will have a super power which is fly-behavior,the shooter person which the player control will have an advantage of fly.
+
+### Date 10.10.2018
+
+we attached an aim to player so he can use it when he want to shot.
+
+### Date 15.10.2018
+we implemented the network lobby manager and we still working to edit as we want.
+
+### Date 20.10.2018
+
+we chose a package to implement from the unity asset store for the cars which will be used in the game which we will work on it after we finish the edition of the network lobby manager so each player can choose which team he want to play with and the type of player (shooter,drive)
+
+### Date 6.11.2018
+we edited טופס הצעה because Mr Dan showed us some mistakes . 
+
+we add
 ### still working until next meeting.
 
  
