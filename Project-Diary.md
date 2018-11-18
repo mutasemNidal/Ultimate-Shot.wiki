@@ -81,8 +81,8 @@ Still learning unity custom HUD so we can finish the lobby manager .
 ### Date 6.11.2018
 we edited טופס הצעה because Mr Dan showed us some mistakes . 
 
-we add
-### still working until next meeting.
+### Date 10.11.2018 
+we finished the lobby manager so each player can join the game with game prefab which he choose.
 
  
  
