@@ -87,8 +87,16 @@ we finished the lobby manager so each player can join the game with game prefab 
 ### Date 17.11.2018 
 we made the character cover system by walls or anything else in the map. 
 
+### Date 21.11.2018
+finally we could implement the package of unity asset store for car controller and some other prefabs of cars and we worked on spawning it in the multiplayer mode.
+
 ### Date 25.11.2018 
 we finished the shooting system for the character and now we are working on testing that everything is work perfect in the multiplayer mode (because we found a bug in pick up weapon when there is more than 1 player) 
+
+### Date 27.11.2018 
+me and my partner discussed about working on game by which how can we distribute the work and what should each one of us do.
+
+ 
  
  
 
