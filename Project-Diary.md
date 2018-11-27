@@ -84,6 +84,11 @@ we edited טופס הצעה because Mr Dan showed us some mistakes .
 ### Date 10.11.2018 
 we finished the lobby manager so each player can join the game with game prefab which he choose.
 
+### Date 17.11.2018 
+we made the character cover system by walls or anything else in the map. 
+
+### Date 25.11.2018 
+we finished the shooting system for the character and now we are working on testing that everything is work perfect in the multiplayer mode (because we found a bug in pick up weapon when there is more than 1 player) 
  
  
 
